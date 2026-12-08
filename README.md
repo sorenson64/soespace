@@ -14,3 +14,9 @@ TO COMPILE
 g++ -O2 timesoe.cpp
 
 this code was written for Linux
+
+DOI link for paper (open access):
+https://doi.org/10.1016/j.ipl.2024.106537
+
+MR link:
+https://mathscinet.ams.org/mathscinet/search/publdoc.html?pg1=MR&s1=4815590
